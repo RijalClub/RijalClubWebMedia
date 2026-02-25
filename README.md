@@ -5,8 +5,10 @@ Public media host for Rijal Club content.
 ## Layout
 
 - `assets/images/*`
-- `assets/pdfs/*`
 - `assets/videos/*`
+
+Note: hadith PDFs are intentionally served from the main site public assets folder,
+not this media repository.
 
 Raw base URL:
 
