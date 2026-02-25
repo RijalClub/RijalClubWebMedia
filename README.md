@@ -4,7 +4,11 @@ Public media host for Rijal Club content.
 
 ## Layout
 
-- `assets/images/*`
+- `assets/images/announcements/*`
+- `assets/images/blog/*`
+- `assets/images/store/*`
+- `assets/images/profile/*`
+- `assets/images/hadith/covers/*`
 - `assets/videos/*`
 
 Note: hadith PDFs are intentionally served from the main site public assets folder,
